@@ -2,6 +2,8 @@
 
 A browser-based formative activity for connecting evidence cards to claims. Teachers can edit and share an activity as JSON. No account, analytics or server-side grading is required.
 
+Live demo: https://lesson-evidence-map.pages.dev/
+
 ## Run locally
 
 Run `node --test core.test.mjs`, then `python3 -m http.server 8765` and open `http://localhost:8765`. The example uses synthetic rainfall observations.
