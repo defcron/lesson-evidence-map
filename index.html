@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lesson Evidence Map</title>
+<style>
+*{box-sizing:border-box}body{font:17px/1.55 system-ui,sans-serif;background:#f1f5f4;color:#172e2b;max-width:850px;margin:2rem auto;padding:0 1rem}h1,h2{line-height:1.2}header,section{background:white;border:1px solid #c8d7d2;border-radius:14px;padding:1.4rem;margin:1rem 0}button,select,textarea{font:inherit}button,select{padding:.5rem;border:1px solid #55736a;border-radius:6px}button{background:#185548;color:white;cursor:pointer}textarea{width:100%;min-height:15rem;font:14px/1.4 monospace}label{display:block;margin:.5rem 0;font-weight:600}button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #b64b15;outline-offset:2px}.card{border-top:1px solid #d4dfdb;padding:.6rem 0}.muted{color:#415e56}.result{white-space:pre-wrap}a{color:#185548}
+</style>
+<header><p class="muted">Offline classroom activity</p><h1>Lesson Evidence Map</h1><p>Practice connecting a claim to supporting evidence. Teachers can edit the activity and share its JSON.</p></header>
+<section><h2 id="lesson-title">Activity</h2><p id="prompt"></p><div id="cards"></div><button id="check">Check connections</button><p id="result" class="result" role="status" aria-live="polite"></p></section>
+<section><h2>Activity editor</h2><p>Use unique IDs for each claim and evidence card. Each evidence card names its matching claim. Changes stay in this browser tab.</p>
+<label for="editor">Activity JSON</label><textarea id="editor" spellcheck="false"></textarea>
+<button id="load">Load activity</button> <button id="reset">Restore example</button><p id="error" role="status" aria-live="polite"></p></section>
+<script type="module" src="./app.mjs"></script></html>
